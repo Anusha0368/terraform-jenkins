@@ -27,5 +27,10 @@ steps {
 sh 'terraform apply -auto-approve'
 }
 }
+stage('terraform Destroy') {
+steps {
+sh 'terraform destroy -auto-approve'
+}
+}
 }
 }
